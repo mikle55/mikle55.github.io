@@ -9,6 +9,7 @@ author_profile: true
 
 I am a graduate student in Computer Science and Technology at **Sun Yat-sen University**. I am a member of the **Intelligence Science and System Lab (iSEE Lab)**, where I am advised by **Prof. Jingke Meng**. I received my bachelor's degree in Computer Science and Technology from **Hunan University**.
 
+
 My research interests include embodied intelligence, visual navigation, vision-and-language navigation (VLN), and generative models. In particular, I focus on risk-aware navigation, collision avoidance, and active target localization for autonomous agents in complex environments. I am also interested in 3D scene representation and compression.
 
 <h1 id="-publications">📝 Publications</h1>
