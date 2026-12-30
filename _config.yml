@@ -1,3 +1,18 @@
+include:
+  - _pages
+
+exclude:
+  - README.md
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+      author_profile: true
+
+
 title: "Liang Li"
 description: "Personal Academic Homepage"
 repository: "mikle55/mikle55.github.io"
